@@ -205,3 +205,7 @@ every environment once connected):
 - `DATABASE_URL_UNPOOLED` — direct, used for schema migrations
 - `RATE_LIMIT_SALT` — set this yourself (`vercel env add RATE_LIMIT_SALT`) so
   IP hashes aren't reproducible from the (open-source) salt default
+
+## License
+
+Commercial license — see [LICENSE.md](LICENSE.md). Not for redistribution or resale as source code.
